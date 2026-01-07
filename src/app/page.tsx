@@ -11,7 +11,7 @@ export default function Home() {
         </div>
       </main>
       <footer className="py-6 text-center text-sm text-muted-foreground">
-        <p>&copy; {new Date().getFullYear()} MediaSwift. All Rights Reserved.</p>
+        <p>&copy; {new Date().getFullYear()} Hexvideo Downloader. All Rights Reserved.</p>
       </footer>
     </div>
   );

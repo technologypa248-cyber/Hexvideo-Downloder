@@ -4,7 +4,7 @@ import { Toaster } from '@/components/ui/toaster';
 import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'MediaSwift',
+  title: 'Hexvideo Downloader',
   description: 'A simple and fast video and audio downloader.',
 };
 
