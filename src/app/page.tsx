@@ -1,13 +1,13 @@
 import { Header } from '@/components/layout/header';
-import { UrlAnalyzer } from '@/components/home/url-analyzer';
+import { Downloader } from '@/components/home/downloader';
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen w-full flex-col">
+    <div className="flex min-h-screen w-full flex-col bg-background">
       <Header />
       <main className="flex-1">
-        <div className="container mx-auto px-4">
-          <UrlAnalyzer />
+        <div className="container mx-auto px-4 py-8 md:py-12">
+          <Downloader />
         </div>
       </main>
       <footer className="py-6 text-center text-sm text-muted-foreground">

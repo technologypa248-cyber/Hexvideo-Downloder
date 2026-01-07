@@ -5,7 +5,7 @@ import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
   title: 'MediaSwift',
-  description: 'Download videos, extract audio, and get AI-powered summaries.',
+  description: 'A simple and fast video and audio downloader.',
 };
 
 export default function RootLayout({
