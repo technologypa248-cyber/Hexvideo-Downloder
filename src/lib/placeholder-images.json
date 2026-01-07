@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "video-thumbnail-1",
+      "description": "A placeholder for a video thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1758599879074-2795a1fa744d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWNoJTIwdHV0b3JpYWx8ZW58MHx8fHwxNzY3Nzk5MzY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech tutorial"
+    },
+    {
+      "id": "playlist-thumbnail-1",
+      "description": "A placeholder for a playlist thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1616356607338-fd87169ecf1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtdXNpYyUyMHBsYXlsaXN0fGVufDB8fHx8MTc2Nzc5OTM2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "music playlist"
+    }
+  ]
 }
